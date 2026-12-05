@@ -50,7 +50,12 @@ export default function PdfDocumentViewer({ url, title }) {
 
   useEffect(() => {
     let active = true;
-    const task = pdfjs.getDocument({ url });
+    const cMapPath = import.meta.env.DEV ? '/node_modules/pdfjs-dist/cmaps/' : './pdf-cmaps/';
+    const task = pdfjs.getDocument({
+      url,
+      cMapUrl: new URL(cMapPath, window.location.href).href,
+      cMapPacked: true,
+    });
     task.promise.then(pdf => {
       if (active) setDocument(pdf);
       else pdf.destroy();
