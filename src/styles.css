@@ -71,7 +71,7 @@ main { max-width: 1060px; margin: auto; padding: 48px 28px 80px; }
 .christmas-banner span { color: #ffdb8c; font-size: 1.15em; }
 .christmas-banner::before, .christmas-banner::after {
   content: '';
-  width: clamp(28px, 10vw, 95px);
+  width: clamp(42px, 12vw, 66px);
   height: 50px;
   background:
     radial-gradient(circle at 53% 64%, #fff0ae 0 2px, transparent 2.5px),
