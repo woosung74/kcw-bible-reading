@@ -139,4 +139,14 @@ export const SUMMARY_BOOKS = [
     description: '솔로몬의 성전 건축과 남유다 왕들의 통치, 바벨론 포로와 귀환의 시작을 살펴봅니다.',
     file: 'kcw-bible-summary-14-2-chronicles.pdf',
   },
+  {
+    order: 15,
+    testament: '구약',
+    book: '에스라',
+    english: 'Ezra',
+    chapters: '1-10장',
+    pages: 5,
+    description: '포로에서 돌아온 백성의 성전 재건과 에스라를 통한 말씀 공동체의 회복을 살펴봅니다.',
+    file: 'kcw-bible-summary-15-ezra.pdf',
+  },
 ];

@@ -2512,8 +2512,14 @@ function App() {
   const nextUnread = allBooks.find((book) => (doneByBook.get(book.name) || 0) < book.chapters) || allBooks[0];
   const todayCount = readingEntries.filter(({ date }) => date === localDateKey()).length;
 
-  return <div className="app-shell">
+  const isDecember = new Date().getMonth() === 11;
+  return <div className={isDecember ? 'app-shell christmas' : 'app-shell'}>
     <Header />
+    {isDecember && <div className="christmas-banner">
+      <span aria-hidden="true">✦</span>
+      <strong>기쁘다 구주 오셨네</strong>
+      <span aria-hidden="true">✦</span>
+    </div>}
     <main>
       {tab === 'home' && <>
         <section className="dashboard">

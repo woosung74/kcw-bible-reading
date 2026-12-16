@@ -39,3 +39,54 @@ main { max-width: 1060px; margin: auto; padding: 48px 28px 80px; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior:auto !important; transition:none !important; } }
 
 .preferences{max-width:1004px;margin:16px auto;padding:16px;border:1px solid #dbe5f0;border-radius:12px}.preferences summary{cursor:pointer;font-weight:700}.preferences label,.record-editor label{display:inline-flex;flex-direction:column;gap:6px;margin:12px 12px 12px 0}.preferences button,.record-editor button,select{font:inherit;padding:10px;border:1px solid #b6c7d8;border-radius:8px;background:#fff;color:#09275b}.preferences p,.source-note{font-size:13px;color:#53647b}.record-editor{margin-top:20px;padding:16px;background:#f3f7fc;border-radius:12px}.record-editor button:disabled{opacity:.4}.source-note a{color:inherit}html[data-font="large"] main,html[data-font="large"] .preferences{zoom:1.15}html[data-font="xlarge"] main,html[data-font="xlarge"] .preferences{zoom:1.3}@media(max-width:700px){html[data-font] .chapter-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.preferences{margin:12px}.preferences input{max-width:100%}.calendar-heading{flex-wrap:wrap;gap:8px}}
+
+/* December */
+.christmas {
+  --navy: #163e35;
+  --coral: #a2293c;
+  --coral-soft: #fff0ed;
+  --blue-soft: #eaf4ed;
+  --line: #e6dfd1;
+  background: #fffcf6;
+  color: var(--navy);
+}
+.christmas .site-header { background: white; }
+.christmas .site-header span { color: #92263a; }
+.christmas-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 4vw, 32px);
+  min-height: 74px;
+  padding: 14px 0;
+  background:
+    radial-gradient(circle at 12px 12px, #fff9 1px, transparent 1.5px) 0 0 / 79px 53px,
+    radial-gradient(circle at 25px 15px, #ffdf9466 1px, transparent 1.5px) 0 0 / 113px 61px,
+    linear-gradient(110deg, #103b33, #205444 50%, #103b33);
+  border-bottom: 3px solid #c49c54;
+  color: #fffcf0;
+  font: 700 clamp(19px, 4.7vw, 27px)/1.45 'AppleMyungjo', 'Batang', serif;
+  letter-spacing: .06em;
+}
+.christmas-banner span { color: #ffdb8c; font-size: 1.15em; }
+.christmas-banner::before, .christmas-banner::after {
+  content: '';
+  width: clamp(28px, 10vw, 95px);
+  height: 50px;
+  background:
+    radial-gradient(circle at 53% 64%, #fff0ae 0 2px, transparent 2.5px),
+    radial-gradient(circle at 42% 71%, #dc4c4c 0 3px, transparent 3.5px),
+    radial-gradient(circle at 63% 82%, #e8b459 0 2px, transparent 2.5px),
+    linear-gradient(#95ba92, #498769);
+  clip-path: polygon(50% 0, 64% 32%, 58% 32%, 74% 60%, 65% 60%, 84% 94%, 54% 94%, 54% 100%, 46% 100%, 46% 94%, 16% 94%, 35% 60%, 26% 60%, 42% 32%, 36% 32%);
+}
+.christmas .progress-ring { background: conic-gradient(#a2293c var(--progress), #dfebe2 0); }
+.christmas .today-area .calendar-shortcut { background: #edf5ee; border-color: #c8dace; }
+.christmas .daily-verse, .christmas .reading-journey {
+  background: linear-gradient(125deg, #fff5dc, #fffdf8 65%, #edf5ed);
+  border-color: #dfc590;
+}
+.christmas .welcome svg { color: #b1842d; }
+.christmas .bottom-nav { background: #123e34; border-top: 2px solid #d2af68; }
+.christmas .bottom-nav button { color: #f4f7ef; }
+.christmas .bottom-nav button.active { color: #ffda88; }
