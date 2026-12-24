@@ -169,4 +169,14 @@ export const SUMMARY_BOOKS = [
     description: '에스더와 모르드개의 용기, 위기에 처한 유다 백성을 구하시는 하나님의 섭리와 부림절의 유래를 살펴봅니다.',
     file: 'kcw-bible-summary-17-esther.pdf',
   },
+  {
+    order: 18,
+    testament: '구약',
+    book: '욥기 전반부',
+    english: 'Job',
+    chapters: '1-21장',
+    pages: 8,
+    description: '고난을 겪는 욥과 세 친구의 대화를 통해 고통 속에서 하나님께 묻고 답을 구하는 욥의 모습을 살펴봅니다.',
+    file: 'kcw-bible-summary-18-job-1-21.pdf',
+  },
 ];
