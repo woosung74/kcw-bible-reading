@@ -2328,8 +2328,8 @@ function ChapterGrid({ book, completed, toggleChapter, toggleBook }) {
 function Vision() {
   return <section className="vision-panel">
     <Heart size={34} strokeWidth={1.7} />
-    <p>웨체스터제일교회 비전</p>
-    <h2>복음을 나누는 교회</h2>
+    <p>웨체스터제일교회 2027 비전</p>
+    <h2>WORLD에서 예수의 제자<small>Discipling</small></h2>
     <div className="gold-rule"><span /></div>
     <blockquote>“하나님을 더 사랑하고<br />더 알기 원합니다.”</blockquote>
     <div className="world-vision">
@@ -2512,14 +2512,17 @@ function App() {
   const nextUnread = allBooks.find((book) => (doneByBook.get(book.name) || 0) < book.chapters) || allBooks[0];
   const todayCount = readingEntries.filter(({ date }) => date === localDateKey()).length;
 
-  const isDecember = new Date().getMonth() === 11;
-  return <div className={isDecember ? 'app-shell christmas' : 'app-shell'}>
+  return <div className="app-shell">
     <Header />
-    {isDecember && <div className="christmas-banner">
-      <span aria-hidden="true">✦</span>
-      <strong>기쁘다 구주 오셨네</strong>
-      <span aria-hidden="true">✦</span>
-    </div>}
+    <div className="vision-banner">
+      <div className="vision-banner-inner">
+        <div>
+          <span>2027 <b>·</b> DISCIPLING</span>
+          <strong>WORLD에서 예수의 제자</strong>
+        </div>
+        <div className="vision-globe" aria-hidden="true"><i /></div>
+      </div>
+    </div>
     <main>
       {tab === 'home' && <>
         <section className="dashboard">

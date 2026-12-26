@@ -172,11 +172,11 @@ export const SUMMARY_BOOKS = [
   {
     order: 18,
     testament: '구약',
-    book: '욥기 전반부',
+    book: '욥기',
     english: 'Job',
-    chapters: '1-21장',
-    pages: 8,
-    description: '고난을 겪는 욥과 세 친구의 대화를 통해 고통 속에서 하나님께 묻고 답을 구하는 욥의 모습을 살펴봅니다.',
-    file: 'kcw-bible-summary-18-job-1-21.pdf',
+    chapters: '1-42장',
+    pages: 13,
+    description: '욥의 고난과 친구들과의 논쟁, 하나님의 응답과 욥의 회복을 살펴봅니다.',
+    file: 'kcw-bible-summary-18-job.pdf',
   },
 ];
